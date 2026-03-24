@@ -265,10 +265,9 @@ function GetInfo()
 				for ic = 1, chapters.Count do
 					local ignore = false
 
-					-- Ignore chapter if it has no pages or an external link
-					local pages = x.XPathString('attributes/pages', chapters.Get(ic))
+					-- Ignore chapter if it has an external link
 					local external_url = x.XPathString('attributes/externalUrl', chapters.Get(ic))
-					if tonumber(pages) < 1 or external_url ~= 'null' then
+					if external_url ~= 'null' then
 						ignore = true
 					end
 
