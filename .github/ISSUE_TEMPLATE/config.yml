@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🐞 Application issue
+    url: https://github.com/dazedcat19/FMD2/issues
+    about: Issues and requests about the application itself should be opened in FMD2's repository instead
+  - name: 🔗 Supported websites
+    url: https://github.com/Slasar41/FMD2-modules/blob/master/docs/SUPPORTED_WEBSITES.md
+    about: List of all supported websites
