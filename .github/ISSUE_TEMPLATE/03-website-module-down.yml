@@ -1,5 +1,5 @@
 name: ❌ Dead website report
-description: Report a broken website module
+description: Report a dead website module
 title: "[dead-website module] "
 labels: [Site Down]
 body:
